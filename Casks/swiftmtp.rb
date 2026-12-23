@@ -7,5 +7,5 @@ cask "swiftmtp" do
   homepage "https://neighbor-z.github.io/swiftmtp-website/"
 
   app "SwiftMTP.app"
-  binary "#{appdir}/SwiftMTP.app/Contents/MacOS/SwiftMTP", target: "SwiftMTP"
+  binary "#{appdir}/SwiftMTP.app/Contents/MacOS/swiftmtp-cli", target: "swiftmtp-cli"
 end
