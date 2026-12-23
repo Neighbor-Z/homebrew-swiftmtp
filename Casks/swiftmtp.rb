@@ -7,5 +7,9 @@ cask "swiftmtp" do
   homepage "https://neighbor-z.github.io/swiftmtp-website/"
 
   app "SwiftMTP.app"
-  binary "#{appdir}/SwiftMTP.app/Contents/MacOS/SwiftMTP", target: "SwiftMTP"
+  binary "#{appdir}/SwiftMTP.app/Contents/MacOS/swiftmtp-cli", target: "swiftmtp-cli"
+
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/SwiftMTP.app"]
+  end
 end
